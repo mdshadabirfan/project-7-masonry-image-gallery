@@ -11,3 +11,67 @@ html, body {
     background: #1a1a1a;
     color: #fafafa;
 }
+main{
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+}
+
+#galleryContainer{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+    grid-template-rows: 2fr 1fr;
+    grid-template-areas: "img1 img2 img2 img2" 
+                         "img1 img3 img4 img5"
+    ;
+    gap: 10px;
+
+}
+#img1{
+    background: url(./img1.jpg);
+    grid-area: img1;
+    background-position: center;
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+#img2{
+    background: url(./img2.jpg);
+    grid-area: img2;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+#img3{
+    background: url(./img3.jpg);
+    grid-area: img3;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+#img4{
+    background: url(./img4.webp);
+    grid-area: img4;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+#img5{
+    background: url(./img5.jpg);
+    grid-area: img5;
+    background-position: top;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+#galleryContainer .img{
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.7s ease;
+}
+#galleryContainer .img:hover{
+    background-size: 110%;
+}
