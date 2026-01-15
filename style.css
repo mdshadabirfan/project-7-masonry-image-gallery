@@ -40,7 +40,7 @@ main{
     background: url(./img2.jpg);
     grid-area: img2;
     background-position: center;
-    background-size: cover;
+    background-size: 100%;
     background-repeat: no-repeat;
 
 }
@@ -48,7 +48,7 @@ main{
     background: url(./img3.jpg);
     grid-area: img3;
     background-position: center;
-    background-size: cover;
+    background-size: 100%;
     background-repeat: no-repeat;
 
 }
@@ -56,7 +56,7 @@ main{
     background: url(./img4.webp);
     grid-area: img4;
     background-position: center;
-    background-size: cover;
+    background-size: 100%;
     background-repeat: no-repeat;
 
 }
@@ -64,7 +64,7 @@ main{
     background: url(./img5.jpg);
     grid-area: img5;
     background-position: top;
-    background-size: cover;
+    background-size: 100%;
     background-repeat: no-repeat;
 }
 #galleryContainer .img{
